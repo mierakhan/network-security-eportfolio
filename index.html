@@ -1,209 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Miera | Network Security E-Portfolio</title>
-<meta name="description" content="Network Security e-portfolio: career exploration, development plan and reflection.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<meta name="theme-color" content="#141014">
-<script>document.documentElement.classList.add("js")</script>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Miera's interactive Cyber Village — academic journey, career exploration and network security portfolio.">
+  <meta name="theme-color" content="#211d25">
+  <title>Miera — Cyber Village</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="progress" id="progress"></div>
-<a class="skip" href="#main">Skip to content</a>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Miera Cyber Village home"><span class="brand-mark">M.</span><span>MIERA <i>/</i> CYBER VILLAGE</span></a>
+    <div class="top-meta"><span class="live-dot"></span> DIGITAL PORTFOLIO <span class="meta-divider">/</span> 2026</div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  </header>
 
-<header class="topbar">
-  <a href="#home" class="brand"><span class="brand-mark">&lt;/&gt;</span> miera.sec</a>
-  <span class="status"><i></i> LEARNING · BUILDING · SECURING</span>
-</header>
-
-<nav class="dock" id="dock" aria-label="Sections">
-  <a href="#home" data-tip="Home">⌂</a>
-  <a href="#background" data-tip="Background">1</a>
-  <a href="#exploration" data-tip="Career Exploration">2</a>
-  <a href="#selected" data-tip="Selected Career">3</a>
-  <a href="#prospects" data-tip="Future Prospects">4</a>
-  <a href="#skills" data-tip="Skills &amp; Gaps">5</a>
-  <a href="#plan" data-tip="Development Plan">6</a>
-  <a href="#reflection" data-tip="Reflection">7</a>
-  <a href="#evidence" data-tip="Evidence">8</a>
-</nav>
-
-<main id="main">
-<!-- HERO -->
-<section class="hero" id="home">
-  <div class="hero-copy">
-    <p class="chip">Network Security · E-Portfolio</p>
-    <h1>I build software<br>with a <span class="glitch" data-text="security mindset.">security mindset.</span></h1>
-    <p class="lead">Computer Science student interested in secure software, automation and the systems that keep digital services safe.</p>
-    <div class="actions">
-      <a class="btn btn-primary" href="#background">Start reading</a>
-      <a class="btn btn-ghost" href="#evidence">See evidence</a>
-    </div>
-  </div>
-  <div class="stage" id="stage" aria-hidden="true">
-    <div class="layer l-back"><div class="win demo" id="demo"><div class="dots"><i></i><i></i><i></i><span>pipeline · illustrative</span></div>
-      <pre><span class="ln" style="--i:0"><em># illustrative demo only</em></span><span class="ln" style="--i:1"><b>$</b> git push origin main</span><span class="ln" style="--i:2"><em>→</em> CI/CD pipeline triggered</span><span class="ln" style="--i:3"><b>✓</b> dependency scan      passed</span><span class="ln" style="--i:4"><b>✓</b> container image scan passed</span><span class="ln ok" style="--i:5"><b>✓</b> build security       PASS</span></pre></div></div>
-    <div class="layer l-mid">
-      <svg viewBox="0 0 120 140" class="shield"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7c6d4"/><stop offset="1" stop-color="#b4586f"/></linearGradient></defs>
-      <path d="M60 6 112 26v46c0 34-22 55-52 64C30 127 8 106 8 72V26z" fill="url(#g)"/><path d="m38 72 16 16 30-34" fill="none" stroke="#1b1519" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </div>
-    <div class="layer l-front"><div class="win code"><div class="dots"><i></i><i></i><i></i></div>
-      <pre><span class="k">const</span> shield = {
-  layers: <span class="s">["network","app","human"]</span>,
-  mindset: <span class="s">"assume breach"</span>
-};</pre></div></div>
-    <span class="orb o1"></span><span class="orb o2"></span>
-  </div>
-  <a href="#background" class="scroll-hint">scroll ↓</a>
-</section>
-
-<!-- 1 -->
-<section class="panel" id="background" style="--z:1">
-  <div class="panel-head"><span class="num">1</span><h2>Academic Background, Interests &amp; Career Direction</h2></div>
-  <div class="grid two">
-    <article class="card">
-      <h3>Who I am</h3>
-      <p>I am a third-year Bachelor of Computer Science (Software Development) with Honours student at Universiti Sultan Zainal Abidin (UniSZA). My interests include software development, artificial intelligence and networking.</p>
-      <ul class="tags"><li>Software Development</li><li>Artificial Intelligence</li><li>Networking</li><li>Cybersecurity</li></ul>
-    </article>
-    <article class="card editor">
-      <div class="dots"><i></i><i></i><i></i><span>profile.json</span></div>
-<pre>{
-  <span class="s">"studying"</span>: <span class="s">"BCS (Hons), Year 3"</span>,
-  <span class="s">"direction"</span>: <span class="s">"Network Security"</span>,
-  <span class="s">"interests"</span>: [<span class="s">"software"</span>, <span class="s">"AI"</span>, <span class="s">"networking"</span>]
-}</pre>
-    </article>
-  </div>
-</section>
-
-<!-- 2 -->
-<section class="panel alt" id="exploration" style="--z:2">
-  <div class="panel-head"><span class="num">2</span><h2>Career Exploration</h2></div>
-  <div class="grid three">
-    <article class="card tilt" data-role="devsecops"><h3>DevSecOps Engineer</h3><p>Integrates security checks into software development, testing and deployment workflows.</p><span class="pill">Selected career</span></article>
-    <article class="card tilt" data-role="appsec"><h3>Application Security Analyst</h3><p>Finds application weaknesses and helps developers improve software security.</p></article>
-    <article class="card tilt" data-role="network"><h3>Network Security Engineer</h3><p>Protects network infrastructure through secure design, monitoring and access controls.</p></article>
-  </div>
-  <div class="card profile-wrap">
-    <div class="profile-top">
-      <h3>Role profile</h3>
-      <div class="role-tabs" role="tablist" aria-label="Choose a career" hidden>
-        <button type="button" role="tab" id="t-devsecops" data-role="devsecops" aria-controls="p-devsecops">DevSecOps</button>
-        <button type="button" role="tab" id="t-appsec" data-role="appsec" aria-controls="p-appsec">AppSec Analyst</button>
-        <button type="button" role="tab" id="t-network" data-role="network" aria-controls="p-network">Network Security</button>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span>01</span> AN INTERACTIVE CAREER JOURNEY</p>
+        <h1>Welcome to<br><em>my little</em> <span>cyber world.</span></h1>
+        <p class="hero-intro">A digital village mapping my academic journey, growing technical skills and direction in network security.</p>
+        <div class="hero-actions">
+          <a class="pill-button" href="#village">Explore the village <span>↘</span></a>
+          <span class="scroll-note">SCROLL TO EXPLORE <b>↓</b></span>
+        </div>
       </div>
+      <div class="hero-art" aria-label="Abstract illustrated digital village">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="sun-disc"></div>
+        <div class="hero-label label-top">FIELD NOTES / 2026</div>
+        <div class="hero-label label-bottom">UNI SZA · NETWORK SECURITY</div>
+        <div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="tower tower-a"><i></i><i></i><i></i></div>
+        <div class="tower tower-b"><i></i><i></i></div>
+        <div class="tower tower-c"><i></i><i></i><i></i><i></i></div>
+        <div class="bridge"></div>
+        <div class="tiny-node node-a"></div><div class="tiny-node node-b"></div><div class="tiny-node node-c"></div>
+        <div class="art-caption">FIG. 01 — A MAP OF WHAT I'M BUILDING</div>
+      </div>
+      <div class="hero-index">PORTFOLIO <span>—</span> 2026</div>
+    </section>
+
+    <section class="intro-strip" id="about">
+      <div class="strip-index">A NOTE FROM THE BUILDER</div>
+      <p>“I’m learning to build digital experiences with a stronger understanding of how systems work — and how they can be protected.”</p>
+      <div class="strip-sign">MIERA <span>✳</span></div>
+    </section>
+
+    <section class="village-section" id="village">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span>02</span> THE INTERACTIVE MAP</p><h2>Explore the <em>village.</em></h2></div>
+        <p class="section-note">Select a building to open a chapter.<br>Each destination represents one part of my journey.</p>
+      </div>
+      <div class="map-toolbar"><span><i class="live-dot"></i> VILLAGE MAP / OVERVIEW</span><span>08 DESTINATIONS <b>↗</b></span></div>
+      <div class="village-map" id="villageMap">
+        <div class="map-grid"></div>
+        <div class="map-sun"></div>
+        <div class="map-path path-one"></div><div class="map-path path-two"></div>
+        <div class="map-water"></div>
+        <button class="building b-academic" data-section="academic"><span class="building-number">01</span><span class="building-roof"></span><span class="building-body"><i></i><i></i><i></i></span><span class="building-name">THE<br>ARCHIVE</span><span class="building-caption">ACADEMICS</span></button>
+        <button class="building b-career" data-section="careers"><span class="building-number">02</span><span class="building-roof"></span><span class="building-body"><i></i><i></i><i></i></span><span class="building-name">CAREER<br>STUDIO</span><span class="building-caption">EXPLORATION</span></button>
+        <button class="building b-security" data-section="selected"><span class="building-number">03</span><span class="building-roof"></span><span class="building-body"><i></i><i></i><i></i></span><span class="building-name">SECURITY<br>LAB</span><span class="building-caption">MY DIRECTION</span></button>
+        <button class="building b-future" data-section="future"><span class="building-number">04</span><span class="building-roof"></span><span class="building-body"><i></i><i></i><i></i></span><span class="building-name">FUTURE<br>OBSERVATORY</span><span class="building-caption">WHAT'S NEXT</span></button>
+        <button class="building b-skills" data-section="skills"><span class="building-number">05</span><span class="building-roof"></span><span class="building-body"><i></i><i></i><i></i></span><span class="building-name">SKILLS<br>WORKSHOP</span><span class="building-caption">CAPABILITIES</span></button>
+        <button class="building b-roadmap" data-section="roadmap"><span class="building-number">06</span><span class="building-roof"></span><span class="building-body"><i></i><i></i><i></i></span><span class="building-name">ROADMAP<br>STATION</span><span class="building-caption">ACTION PLAN</span></button>
+        <button class="building b-reflection" data-section="reflection"><span class="building-number">07</span><span class="building-roof"></span><span class="building-body"><i></i><i></i><i></i></span><span class="building-name">REFLECTION<br>HOUSE</span><span class="building-caption">WHAT I LEARNED</span></button>
+        <button class="building b-evidence" data-section="evidence"><span class="building-number">08</span><span class="building-roof"></span><span class="building-body"><i></i><i></i><i></i></span><span class="building-name">EVIDENCE<br>GALLERY</span><span class="building-caption">PROOF & SOURCES</span></button>
+        <div class="map-compass">N<br><span>↑</span></div>
+        <div class="map-footnote">CLICK A BUILDING TO ENTER <span>✳</span></div>
+      </div>
+      <div class="map-mobile-hint">On mobile, tap a destination below to explore.</div>
+      <div class="destination-list" id="destinationList"></div>
+    </section>
+
+    <section class="chapter" id="academic">
+      <div class="chapter-top"><span>01 / ACADEMIC BACKGROUND</span><span>THE ARCHIVE ↗</span></div>
+      <div class="chapter-grid">
+        <div><p class="eyebrow">WHO I AM</p><h2>Learning.<br><em>Building.</em><br>Connecting.</h2></div>
+        <div class="chapter-content">
+          <p class="lead">I am a third-year Bachelor of Computer Science (Software Development) with Honours student at Universiti Sultan Zainal Abidin (UniSZA).</p>
+          <p>My interests include software development, artificial intelligence and computer networking. Through coursework and project-based learning, I have explored programming, web development, databases, Linux, GitHub and introductory AI integration.</p>
+          <div class="fact-grid"><div><small>UNIVERSITY</small><b>UniSZA</b></div><div><small>PROGRAMME</small><b>Computer Science<br>(Software Development)</b></div><div><small>CURRENT YEAR</small><b>Year 3</b></div><div><small>EXPECTED GRADUATION</small><b>October 2028</b></div></div>
+          <div class="interest-line"><small>AREAS OF INTEREST</small><span>Software Development</span><span>Artificial Intelligence</span><span>Networking</span><span>Network Security</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter dark-chapter" id="careers">
+      <div class="chapter-top"><span>02 / CAREER EXPLORATION</span><span>CAREER STUDIO ↗</span></div>
+      <p class="eyebrow">THREE PATHS, DIFFERENT FOCUS</p><h2>Where could<br><em>this lead?</em></h2>
+      <p class="section-note wide">These roles connect technology with security, but each approaches the problem from a different layer.</p>
+      <div class="career-grid">
+        <article class="career-card"><span class="card-no">01</span><div class="career-symbol">⌘</div><h3>DevSecOps<br>Engineer</h3><p>Integrates security practices into software development and delivery workflows.</p><button class="text-link expand-btn">Explore role <span>↗</span></button><div class="expand-content"><b>Responsibilities</b><p>Automate security checks in CI/CD, manage secure build processes, review dependencies and collaborate with development and operations teams.</p><b>Technical skills</b><p>Linux, Git, scripting, CI/CD, containers, vulnerability scanning and security fundamentals.</p><b>Professional skills</b><p>Collaboration, problem-solving, communication and continuous learning.</p><b>Qualifications & learning</b><p>Relevant computing or cybersecurity degree; practical portfolio work. Examples of relevant learning include secure software development, Linux, cloud-native security fundamentals and CI/CD security training. Certifications are employer-dependent, not universally mandatory.</p><b>Industries</b><p>Software and technology companies, financial services, e-commerce, telecommunications and organisations with in-house development teams.</p><b>Possible pathway</b><p>Junior DevOps / Developer / Security Analyst → DevSecOps Engineer → Senior / Platform Security Engineer.</p></div></article>
+        <article class="career-card"><span class="card-no">02</span><div class="career-symbol">⌁</div><h3>Application<br>Security Analyst</h3><p>Identifies and helps remediate weaknesses in applications before they are exploited.</p><button class="text-link expand-btn">Explore role <span>↗</span></button><div class="expand-content"><b>Responsibilities</b><p>Review application risks, support security testing, analyse findings and work with developers to improve secure coding.</p><b>Technical skills</b><p>Web technologies, OWASP guidance, threat modelling, code review and application testing.</p><b>Professional skills</b><p>Attention to detail, clear reporting, analytical thinking and teamwork.</p><b>Qualifications & learning</b><p>Relevant computing, software engineering or cybersecurity education; practical web security labs and secure-code review experience. Application security training and recognised security certifications may support progression, depending on the employer.</p><b>Industries</b><p>Software product companies, fintech, banking, e-commerce, government and security consulting.</p><b>Possible pathway</b><p>Junior Security Analyst / Developer → Application Security Analyst → Application Security Engineer → Product Security Lead.</p></div></article>
+        <article class="career-card"><span class="card-no">03</span><div class="career-symbol">◈</div><h3>Network Security<br>Engineer</h3><p>Protects network infrastructure through secure design, monitoring and access controls.</p><button class="text-link expand-btn">Explore role <span>↗</span></button><div class="expand-content"><b>Responsibilities</b><p>Help design network controls, review traffic and access policies, monitor security events and support incident response.</p><b>Technical skills</b><p>TCP/IP, routing and switching, segmentation, firewalls, VPNs, monitoring and incident handling.</p><b>Professional skills</b><p>Structured troubleshooting, documentation, communication and sound judgement.</p><b>Qualifications & learning</b><p>Relevant networking, IT or cybersecurity education; practical networking labs and vendor-specific training can be useful. Certifications such as entry-level networking or security credentials may be considered based on role requirements.</p><b>Industries</b><p>Telecommunications, managed security services, banking, healthcare, government and enterprise IT.</p><b>Possible pathway</b><p>Network Support / Network Administrator → Network Security Engineer → Senior Engineer / Security Architect.</p></div></article>
+      </div>
+      <p class="micro-note">Career descriptions are general role profiles; actual responsibilities and qualifications vary by employer.</p>
+    </section>
+
+    <section class="chapter feature-chapter" id="selected">
+      <div class="chapter-top"><span>03 / SELECTED CAREER</span><span>SECURITY LAB ↗</span></div>
+      <div class="feature-layout"><div><p class="eyebrow">MY CURRENT CAREER DIRECTION</p><h2>DevSecOps<br><em>Engineer.</em></h2><p class="lead">Security should not be an afterthought. It should be part of how software is planned, built, tested and delivered.</p><p>DevSecOps interests me because it connects my software development background with security practices. It offers a way to apply security throughout the development lifecycle instead of treating it as a final checkpoint.</p><div class="tag-row"><span>SECURE SDLC</span><span>CI/CD</span><span>CONTAINER SECURITY</span><span>AUTOMATION</span></div></div>
+        <div class="pipeline-card"><div class="pipeline-head"><span>SECURE DELIVERY PIPELINE</span><span class="live-dot"></span></div><div class="pipeline"><div class="pipe-step"><b>01</b><span>CODE</span><small>Git / review</small></div><i>→</i><div class="pipe-step"><b>02</b><span>BUILD</span><small>Dependencies</small></div><i>→</i><div class="pipe-step"><b>03</b><span>TEST</span><small>Security checks</small></div><i>→</i><div class="pipe-step"><b>04</b><span>DEPLOY</span><small>Controlled release</small></div></div><div class="pipeline-foot"><span>CONTINUOUS FEEDBACK</span><span>↻ MONITOR & IMPROVE</span></div><div class="pipeline-caption">CONCEPTUAL WORKFLOW — NOT A CLAIM OF PROFESSIONAL EXPERIENCE</div></div>
+      </div>
+      <div class="relevance-row"><div><small>WHY IT FITS</small><b>Software + security</b><p>Builds on my degree while extending my understanding of secure systems.</p></div><div><small>NETWORK SECURITY LINK</small><b>Infrastructure matters</b><p>Secure delivery depends on protected environments, access control and reliable network communication.</p></div><div><small>WHAT I NEED NEXT</small><b>Practical depth</b><p>Develop hands-on capability in CI/CD security, containers, scripting and threat awareness.</p></div></div>
+    </section>
+
+    <section class="chapter dark-chapter" id="future">
+      <div class="chapter-top"><span>04 / FUTURE PROSPECTS</span><span>OBSERVATORY ↗</span></div>
+      <p class="eyebrow">A MOVING SECURITY LANDSCAPE</p><h2>Prepare for<br><em>what's next.</em></h2>
+      <div class="future-grid"><article><span class="future-index">TREND / 01</span><div class="future-graphic graphic-ai">AI<span>✳</span></div><h3>AI-assisted security</h3><p>AI can help analyse large volumes of alerts, support threat investigation and accelerate security workflows. Professionals still need to validate outputs, understand context and manage false positives.</p><small>SKILLS TO BUILD: AI literacy · alert analysis · critical evaluation</small></article><article><span class="future-index">TREND / 02</span><div class="future-graphic graphic-supply">[ ]<span>↗</span></div><h3>Software supply-chain security</h3><p>Modern applications rely on external packages, build tools and deployment pipelines. Protecting dependencies and build processes is increasingly important.</p><small>SKILLS TO BUILD: dependency analysis · SBOM concepts · secure CI/CD</small></article><article><span class="future-index">TREND / 03</span><div class="future-graphic graphic-zero">0<span>/</span>1</div><h3>Zero Trust principles</h3><p>Access should be continuously evaluated using identity, device and context rather than relying only on network location.</p><small>SKILLS TO BUILD: identity · least privilege · segmentation</small></article></div>
+      <p class="micro-note">These are emerging practice areas, not predictions of guaranteed job outcomes.</p>
+    </section>
+
+    <section class="chapter" id="skills">
+      <div class="chapter-top"><span>05 / TRANSFERABLE SKILLS & GAPS</span><span>SKILLS WORKSHOP ↗</span></div>
+      <div class="chapter-grid"><div><p class="eyebrow">HONEST SELF-ASSESSMENT</p><h2>What I know.<br><em>What I need.</em></h2></div><div class="chapter-content"><p class="lead">My current foundation comes from academic work, personal projects and guided learning. I am still developing specialist cybersecurity skills.</p></div></div>
+      <div class="skills-board"><div class="skill-column"><div class="board-head"><span>01 / CURRENT FOUNDATION</span><span class="status status-foundation">EXPOSED TO</span></div><div class="skill-item"><b>Programming & web development</b><span>Coursework and project experience</span></div><div class="skill-item"><b>MySQL & database concepts</b><span>Academic practical work</span></div><div class="skill-item"><b>Git & GitHub</b><span>Project versioning and sharing</span></div><div class="skill-item"><b>Ubuntu / Linux</b><span>Academic exposure and practice</span></div><div class="skill-item"><b>Docker</b><span>Basic use, including running a project environment</span></div><div class="skill-item"><b>AI chatbot integration</b><span>Flowise, Hermes Agent and knowledge-base preparation</span></div></div><div class="skill-column gap-column"><div class="board-head"><span>02 / DEVELOPMENT GAPS</span><span class="status status-growth">TO DEVELOP</span></div><div class="skill-item"><b>CI/CD security</b><span>Learn pipeline design and automated security checks</span></div><div class="skill-item"><b>Container security</b><span>Practise image scanning and runtime fundamentals</span></div><div class="skill-item"><b>Network security tools</b><span>Build practical experience with monitoring and firewall concepts</span></div><div class="skill-item"><b>Secure coding & testing</b><span>Apply OWASP guidance and practise application testing</span></div><div class="skill-item"><b>Scripting for automation</b><span>Strengthen Python and shell scripting</span></div><div class="skill-item"><b>Incident analysis</b><span>Learn log analysis, triage and structured reporting</span></div></div></div>
+      <div class="transfer-row"><span>TRANSFERABLE SKILLS</span><p>Problem-solving · teamwork and collaboration · adaptability · continuous learning</p></div>
+    </section>
+
+    <section class="chapter dark-chapter" id="roadmap">
+      <div class="chapter-top"><span>06 / PERSONAL CAREER DEVELOPMENT PLAN</span><span>ROADMAP STATION ↗</span></div>
+      <p class="eyebrow">A PRACTICAL PLAN, NOT JUST A TITLE</p><h2>Small steps.<br><em>Real progress.</em></h2>
+      <div class="roadmap"><article><div class="road-time">SHORT TERM <span>0–6 MONTHS</span></div><div class="road-content"><h3>Build the fundamentals</h3><p>Strengthen Linux, networking, Python and secure coding fundamentals. Complete guided labs and document learning outcomes.</p><div class="evidence-label">EVIDENCE: lab notes · GitHub repositories · learning log</div></div></article><article><div class="road-time">MEDIUM TERM <span>6–18 MONTHS</span></div><div class="road-content"><h3>Practise security workflows</h3><p>Build a small CI/CD project with basic automated checks, practise dependency and container scanning, and complete beginner-friendly security labs.</p><div class="evidence-label">EVIDENCE: working demo · screenshots · project documentation</div></div></article><article><div class="road-time">LONG TERM <span>18–36 MONTHS</span></div><div class="road-content"><h3>Prepare for industry</h3><p>Develop a portfolio of secure development work, seek internship exposure and assess suitable entry-level roles or certifications based on skill gaps.</p><div class="evidence-label">EVIDENCE: portfolio · internship applications · assessed skills</div></div></article></div>
+      <p class="micro-note">Timeline is a personal target and may be adjusted according to academic commitments and available opportunities.</p>
+    </section>
+
+    <section class="chapter reflection-chapter" id="reflection">
+      <div class="chapter-top"><span>07 / REFLECTION</span><span>REFLECTION HOUSE ↗</span></div>
+      <div class="reflection-layout"><p class="eyebrow">LOOKING BACK, MOVING FORWARD</p><blockquote>“Knowing the tools is only the beginning. Understanding the risks — and learning how to reduce them — is the real challenge.”</blockquote><div class="reflection-copy"><p>Exploring network security careers has helped me see that security is not limited to one job title or one technical tool. It involves understanding systems, identifying weaknesses, communicating risks and improving solutions continuously.</p><p>My current strength is my software development foundation and willingness to learn new technologies. At the same time, I recognise that I need more hands-on experience in networking, security testing and automated security workflows. This portfolio gives me a clearer direction: build practical skills step by step, document evidence and keep reviewing my progress.</p></div></div>
+    </section>
+
+    <section class="chapter evidence-chapter" id="evidence">
+      <div class="chapter-top"><span>08 / SUPPORTING EVIDENCE & REFERENCES</span><span>EVIDENCE GALLERY ↗</span></div>
+      <p class="eyebrow">DOCUMENT THE WORK</p><h2>Proof of <em>progress.</em></h2>
+      <p class="section-note wide">Add your own certificate scans, project screenshots and lab evidence. Do not upload passwords, API keys or private account information.</p>
+      <div class="evidence-grid">
+        <div class="evidence-slot"><span>01</span><b>Dean's Award</b><small>Insert certificate image</small><div class="upload-mark">＋</div></div>
+        <div class="evidence-slot"><span>02</span><b>Top Coder — 3rd Place</b><small>Insert certificate / proof</small><div class="upload-mark">＋</div></div>
+        <div class="evidence-slot"><span>03</span><b>Google AI Essentials</b><small>Insert certificate image</small><div class="upload-mark">＋</div></div>
+        <div class="evidence-slot"><span>04</span><b>Military Training</b><small>Insert relevant certificate</small><div class="upload-mark">＋</div></div>
+        <div class="evidence-slot"><span>05</span><b>Project Evidence</b><small>MoneyTwin / other verified work</small><div class="upload-mark">＋</div></div>
+        <div class="evidence-slot"><span>06</span><b>Technical Learning</b><small>Insert genuine lab screenshots</small><div class="upload-mark">＋</div></div>
+      </div>
+      <div class="references"><h3>REFERENCES <span>APA 7TH EDITION</span></h3>
+        <ol>
+          <li>Cybersecurity and Infrastructure Security Agency. (n.d.). <i>Secure by design</i>. https://www.cisa.gov/securebydesign</li>
+          <li>National Institute of Standards and Technology. (2024). <i>The NIST Cybersecurity Framework (CSF) 2.0</i> (NIST CSWP 29). https://doi.org/10.6028/NIST.CSWP.29</li>
+          <li>National Institute of Standards and Technology. (2022). <i>Secure software development framework (SSDF) version 1.1: Recommendations for mitigating the risk of software vulnerabilities</i> (SP 800-218). https://doi.org/10.6028/NIST.SP.800-218</li>
+          <li>OWASP Foundation. (n.d.). <i>OWASP Top 10: The ten most critical web application security risks</i>. https://owasp.org/www-project-top-ten/</li>
+          <li>Rose, S., Borchert, O., Mitchell, S., & Connelly, S. (2020). <i>Zero trust architecture</i> (NIST SP 800-207). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.SP.800-207</li>
+        </ol>
+        <p class="micro-note">Review source publication dates and add in-text citations beside the relevant claims before submission. Add any course-specific sources required by your lecturer.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact"><div class="footer-top"><a class="brand" href="#home"><span class="brand-mark">M.</span><span>MIERA <i>/</i> CYBER VILLAGE</span></a><span>BUILT AS A LEARNING JOURNEY <b>✳</b></span></div><div class="footer-bottom"><span>© 2026 Miera · UniSZA</span><a href="#home">BACK TO TOP ↑</a><span>SOFTWARE × SECURITY</span></div></footer>
+
+  <div class="chapter-modal" id="chapterModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-label="Village destination">
+      <div class="modal-head"><span id="modalKicker">DESTINATION / 01</span><button id="modalClose" aria-label="Close">CLOSE ✕</button></div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-foot"><span>CYBER VILLAGE / MIERA</span><button id="modalNext">NEXT DESTINATION ↗</button></div>
     </div>
-    <div class="profile" id="p-devsecops" data-role="devsecops" role="tabpanel" aria-labelledby="t-devsecops">
-      <p class="profile-role">DevSecOps Engineer</p>
-      <div class="pf"><h4>Job responsibilities</h4><ul><li>Add security checks to CI/CD pipelines</li><li>Automate dependency, code and container scanning</li><li>Manage secrets and secure configurations</li><li>Work with developers and operations to fix issues</li></ul></div><div class="pf"><h4>Technical skills</h4><ul><li>Linux and scripting</li><li>Git and CI/CD workflows</li><li>Docker and container basics</li><li>Secure coding and OWASP awareness</li></ul></div><div class="pf"><h4>Personal &amp; professional skills</h4><ul><li>Collaboration across teams</li><li>Problem-solving</li><li>Explaining risk clearly</li><li>Continuous learning</li></ul></div><div class="pf"><h4>Qualifications &amp; certifications</h4><ul><li>Degree in computer science, IT or a related field</li><li>Commonly: CompTIA Security+, AWS Certified Security – Specialty, Certified Kubernetes Security Specialist (CKS)</li></ul></div><div class="pf"><h4>Relevant industries</h4><ul><li>Technology and software companies</li><li>Banking and finance</li><li>Telecommunications</li><li>E-commerce</li></ul></div><div class="pf"><h4>Career progression</h4><ol class="path"><li>Junior developer, DevOps or IT role</li><li>DevSecOps Engineer</li><li>Senior or lead engineer</li><li>Security architect</li></ol></div>
-    </div>
-    <div class="profile" id="p-appsec" data-role="appsec" role="tabpanel" aria-labelledby="t-appsec">
-      <p class="profile-role">Application Security Analyst</p>
-      <div class="pf"><h4>Job responsibilities</h4><ul><li>Review code and applications for weaknesses</li><li>Run static and dynamic security testing</li><li>Prioritise findings and recommend fixes</li><li>Support secure development practices</li></ul></div><div class="pf"><h4>Technical skills</h4><ul><li>Web security and the OWASP Top 10</li><li>Code review</li><li>Authentication and API security</li><li>Scripting for testing and reporting</li></ul></div><div class="pf"><h4>Personal &amp; professional skills</h4><ul><li>Attention to detail</li><li>Analytical thinking</li><li>Communicating with developers</li><li>Ethical judgement</li></ul></div><div class="pf"><h4>Qualifications &amp; certifications</h4><ul><li>Degree in computer science, IT or cybersecurity</li><li>Commonly: CompTIA Security+, CSSLP, GIAC GWAPT or CEH</li></ul></div><div class="pf"><h4>Relevant industries</h4><ul><li>Software and technology companies</li><li>Banking and fintech</li><li>E-commerce</li><li>Healthcare IT</li></ul></div><div class="pf"><h4>Career progression</h4><ol class="path"><li>Junior developer or security analyst</li><li>Application Security Analyst</li><li>Senior AppSec engineer</li><li>Security architect or lead</li></ol></div>
-    </div>
-    <div class="profile" id="p-network" data-role="network" role="tabpanel" aria-labelledby="t-network">
-      <p class="profile-role">Network Security Engineer</p>
-      <div class="pf"><h4>Job responsibilities</h4><ul><li>Design and maintain firewalls, VPNs and segmentation</li><li>Monitor traffic and investigate alerts</li><li>Manage access controls and secure configurations</li><li>Respond to network security incidents</li></ul></div><div class="pf"><h4>Technical skills</h4><ul><li>TCP/IP, routing and switching</li><li>Firewalls, IDS/IPS and VPNs</li><li>TLS and network monitoring</li><li>Linux and scripting</li></ul></div><div class="pf"><h4>Personal &amp; professional skills</h4><ul><li>Troubleshooting under pressure</li><li>Clear documentation</li><li>Teamwork with IT and operations</li><li>Risk awareness</li></ul></div><div class="pf"><h4>Qualifications &amp; certifications</h4><ul><li>Degree in computer science, IT or networking</li><li>Commonly: CCNA, CompTIA Security+, CCNP Security; later CISSP</li></ul></div><div class="pf"><h4>Relevant industries</h4><ul><li>Telecommunications and ISPs</li><li>Banking and finance</li><li>Government and defence</li><li>Data centres and cloud providers</li></ul></div><div class="pf"><h4>Career progression</h4><ol class="path"><li>Network or IT support</li><li>Network Security Engineer</li><li>Senior engineer</li><li>Security architect or manager</li></ol></div>
-    </div>
-    <p class="profile-note">General role information based on typical job requirements. Certifications are examples for each role, not qualifications I hold.</p>
   </div>
-  <div class="card term">
-    <div class="dots"><i></i><i></i><i></i><span>explore.sh</span></div>
-<pre><b>$</b> compare --roles 3 --by "skills, demand, salary"
-<em>→</em> Comparing responsibilities, technical skills and career pathways.<span class="cursor"></span></pre>
-  </div>
-</section>
-
-<!-- 3 -->
-<section class="panel" id="selected" style="--z:3">
-  <div class="panel-head"><span class="num">3</span><h2>Selected Career &amp; Relevance to Network Security</h2></div>
-  <div class="grid two">
-    <article class="card">
-      <h3>My choice: DevSecOps Engineer</h3>
-      <p>This role connects my software development interests with security. It helps reduce risk by integrating security into the software delivery lifecycle.</p>
-      <ul class="check"><li>Automated security testing in CI/CD</li><li>Dependency and container scanning</li><li>Secure configuration and access control</li></ul>
-    </article>
-    <article class="card net">
-      <svg viewBox="0 0 320 220" role="img" aria-label="Network diagram: internet, firewall, switch and three hosts">
-        <g class="links"><path d="M160 30V80M160 110 80 160M160 110V160M160 110 240 160"/></g>
-        <g class="nodes">
-          <circle cx="160" cy="30" r="20"/><rect x="138" y="78" width="44" height="32" rx="10" class="hot"/>
-          <circle cx="80" cy="170" r="16"/><circle cx="160" cy="170" r="16"/><circle cx="240" cy="170" r="16"/>
-        </g>
-        <g class="lbl"><text x="160" y="34" text-anchor="middle">NET</text><text x="160" y="99" text-anchor="middle">FW</text></g>
-      </svg>
-    </article>
-  </div>
-</section>
-
-<!-- 4 -->
-<section class="panel alt" id="prospects" style="--z:4">
-  <div class="panel-head"><span class="num">4</span><h2>Future Prospects</h2></div>
-  <ol class="timeline">
-    <li><b>Emerging trend 01</b><p>AI-assisted security monitoring and vulnerability prioritisation.</p></li>
-    <li><b>Emerging trend 02</b><p>Software supply-chain security, including dependency checks and SBOM practices.</p></li>
-    <li><b>Career impact</b><p>DevSecOps professionals need skills in automation, secure development and continuous risk assessment.</p></li>
-  </ol>
-  <div class="grid three stats">
-    <div class="card"><strong>AI</strong><p>Security automation</p></div>
-    <div class="card"><strong>SBOM</strong><p>Software transparency</p></div>
-    <div class="card"><strong>CI/CD</strong><p>Secure delivery</p></div>
-  </div>
-</section>
-
-<!-- 5 -->
-<section class="panel" id="skills" style="--z:5">
-  <div class="panel-head"><span class="num">5</span><h2>Transferable Skills &amp; Competency Gaps</h2></div>
-  <div class="grid two">
-    <article class="card">
-      <h3>Current foundation</h3>
-      <ul class="check"><li>Programming and web development foundations</li><li>Git and GitHub — basic practical use</li><li>Docker — basic practical use</li><li>Ubuntu/Linux — academic and practical exposure</li><li>AI chatbot integration through MoneyTwin AI</li></ul>
-    </article>
-    <article class="card gap">
-      <h3>Competency gaps</h3>
-      <ul class="check"><li>CI/CD automation with GitHub Actions</li><li>Secure coding and OWASP practices</li><li>Security scanning with Semgrep and Trivy</li><li>Linux and container hardening</li><li>Hands-on network security testing</li></ul>
-      <p class="note">These are development areas, not claimed experience.</p>
-    </article>
-  </div>
-</section>
-
-<!-- 6 -->
-<section class="panel alt" id="plan" style="--z:6">
-  <div class="panel-head"><span class="num">6</span><h2>Personal Career Development Plan</h2></div>
-  <div class="grid three roadmap">
-    <article class="card"><h3>Month 1–2</h3><p>Strengthen Linux skills and build a basic GitHub Actions workflow.</p><span class="pill">Linux · CI/CD</span></article>
-    <article class="card"><h3>Month 3–4</h3><p>Practise web security in a safe lab and scan a Docker image.</p><span class="pill">OWASP · Trivy</span></article>
-    <article class="card"><h3>Month 5–6</h3><p>Study network controls and combine security checks in a portfolio pipeline.</p><span class="pill">TLS · Secure pipeline</span></article>
-  </div>
-</section>
-
-<!-- 7 -->
-<section class="panel" id="reflection" style="--z:7">
-  <div class="panel-head"><span class="num">7</span><h2>Reflection</h2></div>
-  <blockquote class="card quote">
-    “I learned that secure software requires more than writing code. I need to keep building practical skills in automation, testing and network security.”
-    <footer>What changed · What surprised me · What's next</footer>
-  </blockquote>
-</section>
-
-<!-- 8 -->
-<section class="panel alt last" id="evidence" style="--z:8">
-  <div class="panel-head"><span class="num">8</span><h2>Supporting Evidence &amp; References</h2></div>
-  <div class="grid two">
-    <article class="card"><h3>Evidence</h3>
-      <ul class="files"><li>MoneyTwin AI project screenshots</li><li>Google AI Essentials certificate</li><li>Relevant academic and training evidence</li></ul></article>
-    <article class="card"><h3>References</h3>
-      <ol class="refs"><li>Add verified sources in APA 7 format.</li><li>Include in-text citations in the relevant sections.</li></ol></article>
-  </div>
-  <footer class="foot">© <span id="year"></span> Miera · Built with HTML, CSS &amp; JavaScript</footer>
-</section>
-</main>
-<script src="script.js" defer></script>
+  <nav class="bottom-dock" aria-label="Quick navigation"><a href="#home" title="Home">⌂</a><a href="#village" title="Village map">⌘</a><a href="#academic" title="Academic">01</a><a href="#careers" title="Careers">02</a><a href="#selected" title="Selected career">03</a><a href="#roadmap" title="Roadmap">06</a><a href="#evidence" title="Evidence">08</a></nav>
+  <script src="script.js"></script>
 </body>
 </html>
