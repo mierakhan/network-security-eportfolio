@@ -7,7 +7,9 @@
 <meta name="description" content="Network Security e-portfolio: career exploration, development plan and reflection.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#141014">
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -44,11 +46,8 @@
     </div>
   </div>
   <div class="stage" id="stage" aria-hidden="true">
-    <div class="layer l-back"><div class="win"><div class="dots"><i></i><i></i><i></i></div>
-      <pre><b>$</b> git push origin main
-<em>22/tcp</em>  open  ssh
-<em>443/tcp</em> open  https
-<b>$</b> ./deploy --secure</pre></div></div>
+    <div class="layer l-back"><div class="win demo" id="demo"><div class="dots"><i></i><i></i><i></i><span>pipeline · illustrative</span></div>
+      <pre><span class="ln" style="--i:0"><em># illustrative demo only</em></span><span class="ln" style="--i:1"><b>$</b> git push origin main</span><span class="ln" style="--i:2"><em>→</em> CI/CD pipeline triggered</span><span class="ln" style="--i:3"><b>✓</b> dependency scan      passed</span><span class="ln" style="--i:4"><b>✓</b> container image scan passed</span><span class="ln ok" style="--i:5"><b>✓</b> build security       PASS</span></pre></div></div>
     <div class="layer l-mid">
       <svg viewBox="0 0 120 140" class="shield"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7c6d4"/><stop offset="1" stop-color="#b4586f"/></linearGradient></defs>
       <path d="M60 6 112 26v46c0 34-22 55-52 64C30 127 8 106 8 72V26z" fill="url(#g)"/><path d="m38 72 16 16 30-34" fill="none" stroke="#1b1519" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -69,13 +68,13 @@
   <div class="grid two">
     <article class="card">
       <h3>Who I am</h3>
-      <p>I am pursuing a Bachelor of Computer Science (Software Development) with Honours at Universiti Sultan Zainal Abidin (UniSZA). My interests include software development, artificial intelligence and networking.</p>
+      <p>I am a third-year Bachelor of Computer Science (Software Development) with Honours student at Universiti Sultan Zainal Abidin (UniSZA). My interests include software development, artificial intelligence and networking.</p>
       <ul class="tags"><li>Software Development</li><li>Artificial Intelligence</li><li>Networking</li><li>Cybersecurity</li></ul>
     </article>
     <article class="card editor">
       <div class="dots"><i></i><i></i><i></i><span>profile.json</span></div>
 <pre>{
-  <span class="s">"studying"</span>: <span class="s">"BCS (Hons)"</span>,
+  <span class="s">"studying"</span>: <span class="s">"BCS (Hons), Year 3"</span>,
   <span class="s">"direction"</span>: <span class="s">"Network Security"</span>,
   <span class="s">"interests"</span>: [<span class="s">"software"</span>, <span class="s">"AI"</span>, <span class="s">"networking"</span>]
 }</pre>
@@ -87,9 +86,32 @@
 <section class="panel alt" id="exploration" style="--z:2">
   <div class="panel-head"><span class="num">2</span><h2>Career Exploration</h2></div>
   <div class="grid three">
-    <article class="card tilt"><h3>DevSecOps Engineer</h3><p>Integrates security checks into software development, testing and deployment workflows.</p><span class="pill">Selected career</span></article>
-    <article class="card tilt"><h3>Application Security Analyst</h3><p>Finds application weaknesses and helps developers improve software security.</p></article>
-    <article class="card tilt"><h3>Network Security Engineer</h3><p>Protects network infrastructure through secure design, monitoring and access controls.</p></article>
+    <article class="card tilt" data-role="devsecops"><h3>DevSecOps Engineer</h3><p>Integrates security checks into software development, testing and deployment workflows.</p><span class="pill">Selected career</span></article>
+    <article class="card tilt" data-role="appsec"><h3>Application Security Analyst</h3><p>Finds application weaknesses and helps developers improve software security.</p></article>
+    <article class="card tilt" data-role="network"><h3>Network Security Engineer</h3><p>Protects network infrastructure through secure design, monitoring and access controls.</p></article>
+  </div>
+  <div class="card profile-wrap">
+    <div class="profile-top">
+      <h3>Role profile</h3>
+      <div class="role-tabs" role="tablist" aria-label="Choose a career" hidden>
+        <button type="button" role="tab" id="t-devsecops" data-role="devsecops" aria-controls="p-devsecops">DevSecOps</button>
+        <button type="button" role="tab" id="t-appsec" data-role="appsec" aria-controls="p-appsec">AppSec Analyst</button>
+        <button type="button" role="tab" id="t-network" data-role="network" aria-controls="p-network">Network Security</button>
+      </div>
+    </div>
+    <div class="profile" id="p-devsecops" data-role="devsecops" role="tabpanel" aria-labelledby="t-devsecops">
+      <p class="profile-role">DevSecOps Engineer</p>
+      <div class="pf"><h4>Job responsibilities</h4><ul><li>Add security checks to CI/CD pipelines</li><li>Automate dependency, code and container scanning</li><li>Manage secrets and secure configurations</li><li>Work with developers and operations to fix issues</li></ul></div><div class="pf"><h4>Technical skills</h4><ul><li>Linux and scripting</li><li>Git and CI/CD workflows</li><li>Docker and container basics</li><li>Secure coding and OWASP awareness</li></ul></div><div class="pf"><h4>Personal &amp; professional skills</h4><ul><li>Collaboration across teams</li><li>Problem-solving</li><li>Explaining risk clearly</li><li>Continuous learning</li></ul></div><div class="pf"><h4>Qualifications &amp; certifications</h4><ul><li>Degree in computer science, IT or a related field</li><li>Commonly: CompTIA Security+, AWS Certified Security – Specialty, Certified Kubernetes Security Specialist (CKS)</li></ul></div><div class="pf"><h4>Relevant industries</h4><ul><li>Technology and software companies</li><li>Banking and finance</li><li>Telecommunications</li><li>E-commerce</li></ul></div><div class="pf"><h4>Career progression</h4><ol class="path"><li>Junior developer, DevOps or IT role</li><li>DevSecOps Engineer</li><li>Senior or lead engineer</li><li>Security architect</li></ol></div>
+    </div>
+    <div class="profile" id="p-appsec" data-role="appsec" role="tabpanel" aria-labelledby="t-appsec">
+      <p class="profile-role">Application Security Analyst</p>
+      <div class="pf"><h4>Job responsibilities</h4><ul><li>Review code and applications for weaknesses</li><li>Run static and dynamic security testing</li><li>Prioritise findings and recommend fixes</li><li>Support secure development practices</li></ul></div><div class="pf"><h4>Technical skills</h4><ul><li>Web security and the OWASP Top 10</li><li>Code review</li><li>Authentication and API security</li><li>Scripting for testing and reporting</li></ul></div><div class="pf"><h4>Personal &amp; professional skills</h4><ul><li>Attention to detail</li><li>Analytical thinking</li><li>Communicating with developers</li><li>Ethical judgement</li></ul></div><div class="pf"><h4>Qualifications &amp; certifications</h4><ul><li>Degree in computer science, IT or cybersecurity</li><li>Commonly: CompTIA Security+, CSSLP, GIAC GWAPT or CEH</li></ul></div><div class="pf"><h4>Relevant industries</h4><ul><li>Software and technology companies</li><li>Banking and fintech</li><li>E-commerce</li><li>Healthcare IT</li></ul></div><div class="pf"><h4>Career progression</h4><ol class="path"><li>Junior developer or security analyst</li><li>Application Security Analyst</li><li>Senior AppSec engineer</li><li>Security architect or lead</li></ol></div>
+    </div>
+    <div class="profile" id="p-network" data-role="network" role="tabpanel" aria-labelledby="t-network">
+      <p class="profile-role">Network Security Engineer</p>
+      <div class="pf"><h4>Job responsibilities</h4><ul><li>Design and maintain firewalls, VPNs and segmentation</li><li>Monitor traffic and investigate alerts</li><li>Manage access controls and secure configurations</li><li>Respond to network security incidents</li></ul></div><div class="pf"><h4>Technical skills</h4><ul><li>TCP/IP, routing and switching</li><li>Firewalls, IDS/IPS and VPNs</li><li>TLS and network monitoring</li><li>Linux and scripting</li></ul></div><div class="pf"><h4>Personal &amp; professional skills</h4><ul><li>Troubleshooting under pressure</li><li>Clear documentation</li><li>Teamwork with IT and operations</li><li>Risk awareness</li></ul></div><div class="pf"><h4>Qualifications &amp; certifications</h4><ul><li>Degree in computer science, IT or networking</li><li>Commonly: CCNA, CompTIA Security+, CCNP Security; later CISSP</li></ul></div><div class="pf"><h4>Relevant industries</h4><ul><li>Telecommunications and ISPs</li><li>Banking and finance</li><li>Government and defence</li><li>Data centres and cloud providers</li></ul></div><div class="pf"><h4>Career progression</h4><ol class="path"><li>Network or IT support</li><li>Network Security Engineer</li><li>Senior engineer</li><li>Security architect or manager</li></ol></div>
+    </div>
+    <p class="profile-note">General role information based on typical job requirements. Certifications are examples for each role, not qualifications I hold.</p>
   </div>
   <div class="card term">
     <div class="dots"><i></i><i></i><i></i><span>explore.sh</span></div>
@@ -182,6 +204,6 @@
   <footer class="foot">© <span id="year"></span> Miera · Built with HTML, CSS &amp; JavaScript</footer>
 </section>
 </main>
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 </body>
 </html>
